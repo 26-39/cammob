@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CamApp</string>
+    <string name="allow_laptop_access">Allow laptop access</string>
+    <string name="allow_laptop_access_desc">When ON, paired desktops stream immediately. When OFF, prompt Allow/Deny before sending any video frame.</string>
+    <string name="scan_qr">Pair via QR Code</string>
+    <string name="switch_camera">Switch Front / Rear</string>
+    <string name="stop_stream">Stop Streaming</string>
+    <string name="notification_channel_stream">CamApp Camera Service</string>
+    <string name="notification_channel_prompt">CamApp Access Request</string>
+</resources>
